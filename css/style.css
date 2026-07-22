@@ -1,0 +1,161 @@
+* {
+  font-family: "Montserrat", sans-serif;
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  color: #333;
+}
+
+/* 1. CENTRALIZAÇÃO TOTAL NA TELA */
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center; /* Centraliza na horizontal */
+  align-items: center;     /* Centraliza na vertical */
+  background: linear-gradient(180deg, rgba(234, 2, 255, 1) 0%, #0097ff 100%);
+  padding: 1rem;
+}
+
+input:focus {
+  outline: none;
+}
+
+/* 2. CARD PRINCIPAL */
+#register-container {
+  width: 100%;
+  max-width: 900px;
+  min-height: 80vh;
+  display: flex;
+  background-color: #fff; /* Fundo do lado do formulário */
+  border-radius: 10px;    /* Opcional: cantos arredondados */
+  overflow: hidden;       /* Garante que a imagem não saia da borda */
+  
+  /* CORRIGIDO: de 0pv para 0px */
+  box-shadow: rgba(50, 50, 93, 0.25) 0px 13px 27px -5px,
+              rgba(0, 0, 0, 0.3) 0px 8px 16px -8px; 
+}
+
+/* 3. LADO ESQUERDO (BANNER) */
+#register-banner {
+  background: url('../img/bg-form.jpg.jpg');
+  background-size: cover;
+  background-position: center;
+  width: 50%;
+}
+
+#banner-layer {
+  background-color: rgba(25, 11, 122, 0.7);
+  height: 100%;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+#register-banner h1 {
+  font-size: 3rem;
+  margin-bottom: 1.5rem;
+  color: #fff;
+  word-spacing: 50rem;
+}
+
+/* 4. LADO DIREITO (FORMULÁRIO) - Adicione/ajuste essa classe com o ID do seu form */
+#register-form, 
+.form-container {
+  width: 50%;
+  padding: 2.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+#register-form h2{
+  text-align: center;
+  margin-bottom: 1rem;
+  font-size: 2.2rem;
+}
+
+#register-form p{
+  text-align: center;
+  margin-bottom: 1.5rem;
+  color: #aaa;
+  font-size: 0.8rem;
+}
+
+.form-control{
+  margin-bottom: 1rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.form-control label{
+  font-weight: bold;
+  margin-bottom: .6rem;
+}
+
+/* Transição suave para todas as interações do input */
+.form-control input {
+  border: none;
+  border-bottom: 2px solid #ccc;
+  padding: 0.6rem 0;
+  transition: border-color 0.3s ease;
+}
+
+/* Destaque ao clicar no campo */
+.form-control input:focus {
+  border-bottom-color: #0097ff;
+}
+
+/* Troque #generate-password por #open-generate-password para o efeito de ponteiro no clique */
+#open-generate-password {
+  font-weight: bold;
+  cursor: pointer;
+  color: #0097ff;
+  transition: 0.4s;
+}
+
+#open-generate-password:hover {
+  color: #09f;
+  text-decoration: underline;
+}
+
+/* Ajustado para #generate-password (id igual ao do HTML) e adicionada classe .hide */
+#register-form #generate-password {
+  background-color: #c7f0be;
+  border: 1px dashed #39f300; /* Borda tracejada dá ideia de código/senha */
+  border-radius: 8px;
+  padding: 0.8rem;
+  text-align: center;
+  margin: 1rem 0;
+  animation: fadeIn 0.4s ease-in-out; /* Entrada suave */
+}
+
+/* Animação para quando a caixa surgir */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-5px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+#register-form #generated-password p {
+  color: #81d340;
+  margin-bottom: 0.5rem;
+}
+
+#register-form input[type="submit"]{
+  background-color: #81d340;
+  color: #fff;
+  opacity: 0.8;
+  border: none;
+  border-radius: 2rem;
+  padding: 1rem 1.4rem;
+  max-width: 150px;
+  cursor: pointer;
+  align-self: flex-end;
+  transition: 0.4s;
+}
+
+#register-form input[type="submit"]:hover {
+  opacity: 1;
+
+}

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerador de Senha</title>
+
+    <!-- Fontes do Google -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+    <!-- CSS do projeto -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- JS do projeto -->
+    <script src="js/scripts.js" defer></script>
+</head>
+<body>
+
+    <!-- CONTAINER PRINCIPAL (Abraça tudo) -->
+    <div id="register-container">
+
+        <!-- Lado Esquerdo: Banner com a Imagem -->
+        <div id="register-banner">
+            <div id="banner-layer">
+                <h1>Seja Bem-Vindo</h1>
+            </div>
+        </div>
+
+        <!-- Lado Direito: Formulário -->
+        <div id="register-form">
+            <h2>Crie sua conta:</h2>
+            <p>Registre-se para utilizar todas as funcionalidades do sistema</p>
+
+            <form>
+                <div class="form-control">
+                    <label for="name">Nome</label>
+                    <input type="text" name="name" id="name" placeholder="Digite seu nome">
+                </div>
+
+                <div class="form-control">
+                    <label for="email">E-mail</label>
+                    <input type="email" name="email" id="email" placeholder="Digite seu E-mail">
+                </div>
+
+                <div class="form-control">
+                    <label for="password">Senha</label>
+                    <input type="password" name="password" id="password" placeholder="Digite a sua senha">
+                </div>
+
+                <div id="generate-password" class="hide">
+                    <p>Aqui está a sua senha: </p>
+                    <h4></h4>
+                </div>
+
+                <p class="help-text">
+                    Quer ajuda para gerar uma senha segura? <span id="open-generate-password">Clique aqui</span>
+                </p>
+
+                <div class="form-control">
+                    <label for="confirmpassword">Confirmação de senha</label>
+                    <input type="password" name="confirmpassword" id="confirmpassword" placeholder="Confirme sua senha">
+                </div>
+
+                <input type="submit" value="Cadastrar">
+            </form>
+        </div>
+
+    </div>
+
+</body>
+</html>
